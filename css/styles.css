@@ -1,0 +1,11 @@
+article {
+    border: 1px solid black;
+    box-shadow: -5px 5px 10px rgb(93, 212, 255);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+article h2 {
+    color: white;
+    background-color: rgb(93, 212, 255);
+}
